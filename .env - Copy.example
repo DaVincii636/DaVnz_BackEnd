@@ -1,0 +1,5 @@
+# Rename this file to .env and fill in your JDoodle keys
+# Get them from: https://www.jdoodle.com/compiler-api
+JDOODLE_CLIENT_ID=e5c27c1adb909cbc82f7808f3f13eeda
+JDOODLE_CLIENT_SECRET=6b18865e3abfa05720850e3101dade66f1af8a4c09ec97bc0ba9e9dfe73e41c7
+PORT=3000

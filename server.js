@@ -1,8 +1,4 @@
-/* ============================================================
-   server.js — DaVnz Backend
-   Student: Vincent Martin Torres Canillas | 24-1433
-   2nd Year BSIT | 2nd Sem AY 2025-2026 | QCU
-   ============================================================ */
+/* server.js — DaVnz Backend */
 
 require('dotenv').config();
 const express = require('express');
